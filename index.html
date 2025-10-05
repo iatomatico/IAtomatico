@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO Optimized Meta Tags -->
+    <title>IAtomatico | Agentes de IA para PYMEs y Startups - Automatiza tu Negocio</title>
+    <meta name="description" content="IAtomatico ofrece agentes de inteligencia artificial especializados para PYMEs y startups. Automatiza ventas, atención al cliente, generación de leads y gestión de Shopify. ¡Agenda tu llamada de diagnóstico hoy!">
+    <meta name="keywords" content="agentes IA, inteligencia artificial para empresas, automatización PYMEs, agentes de ventas IA, generador de leads, asistente WhatsApp IA, Shopify IA, startups IA">
+    <meta name="author" content="IAtomatico">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="IAtomatico | Agentes de IA para PYMEs y Startups">
+    <meta property="og:description" content="Automatiza tu negocio con agentes de inteligencia artificial especializados. Diseñado para PYMEs y startups que quieren escalar sin complicaciones.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.iatomatico.com">
+    <meta property="og:image" content="https://placehold.co/1200x630/2563eb/white?text=IAtomatico+Agentes+IA">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://www.iatomatico.com">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --light: #f8fafc;
+            --dark: #0f172a;
+            --gray: #64748b;
+            --light-gray: #e2e8f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--dark);
+            line-height: 1.6;
+            background-color: var(--light);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* Header */
+        header {
+            padding: 1.5rem 0;
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .logo span {
+            color: var(--dark);
+        }
+
+        .language-toggle {
+            background: none;
+            border: 1px solid var(--light-gray);
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            color: var(--dark);
+            transition: all 0.3s ease;
+        }
+
+        .language-toggle:hover {
+            background-color: var(--light-gray);
+            border-color: var(--primary);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 5rem 0;
+            text-align: center;
+            background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: var(--dark);
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--gray);
+            max-width: 700px;
+            margin: 0 auto 2.5rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary);
+            color: white;
+            padding: 12px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 2px solid var(--primary);
+        }
+
+        .btn:hover {
+            background-color: white;
+            color: var(--primary);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+        }
+
+        /* Section Styling */
+        section {
+            padding: 5rem 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--dark);
+            margin-bottom: 1rem;
+        }
+
+        .section-title p {
+            color: var(--gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Agents Section */
+        .agents-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .agent-card {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .agent-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(37, 99, 235, 0.15);
+        }
+
+        .agent-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            color: white;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .agent-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+
+        .agent-card p {
+            color: var(--gray);
+            font-size: 0.95rem;
+        }
+
+        .agent-note {
+            color: var(--gray);
+            font-size: 0.8rem;
+            margin-top: 1rem;
+            font-style: italic;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background-color: white;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 12px;
+            border-left: 4px solid var(--primary);
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            color: var(--dark);
+            margin-bottom: 1.5rem;
+            line-height: 1.7;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .testimonial-role {
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        /* Contact Form */
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--dark);
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid var(--light-gray);
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        .date-time-group {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 14px;
+            font-size: 1.1rem;
+            cursor: pointer;
+        }
+
+        /* Success Message */
+        .success-message {
+            display: none;
+            text-align: center;
+            padding: 2rem;
+            background: #dcfce7;
+            border-radius: 12px;
+            color: #166534;
+            font-weight: 500;
+        }
+
+        /* Form Response Display (for testing) */
+        .form-response {
+            display: none;
+            margin-top: 2rem;
+            padding: 1.5rem;
+            background: #f1f5f9;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary);
+        }
+
+        .form-response h3 {
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+
+        .form-response p {
+            margin: 0.3rem 0;
+            color: var(--gray);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 2.5rem 0 1.5rem;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .connect-info {
+            text-align: center;
+            color: #cbd5e1;
+            font-size: 1rem;
+        }
+
+        .connect-info p {
+            margin: 0.3rem 0;
+        }
+
+        .legal-links {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .legal-links a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .legal-links a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+        .copyright {
+            text-align: center;
+            color: #94a3b8;
+            font-size: 0.9rem;
+            margin-top: 1rem;
+        }
+
+        /* Legal Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.7);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background: white;
+            width: 90%;
+            max-width: 700px;
+            max-height: 80vh;
+            overflow-y: auto;
+            padding: 2rem;
+            border-radius: 12px;
+            position: relative;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 1rem;
+            right: 1.5rem;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--gray);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .date-time-group {
+                grid-template-columns: 1fr;
+            }
+            
+            section {
+                padding: 3rem 0;
+            }
+            
+            .header-content {
+                flex-wrap: wrap;
+                gap: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero {
+                padding: 3rem 0;
+            }
+            
+            .header-content {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .legal-links {
+                flex-direction: column;
+                align-items: center;
+                gap: 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">IA<span>tomatico</span></div>
+            <button id="languageToggle" class="language-toggle">ES</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1 data-lang="hero-title">Automatiza tu negocio con Agentes de Inteligencia Artificial</h1>
+            <p data-lang="hero-desc">IAtomatico ofrece agentes especializados que trabajan 24/7 para aumentar tus ventas, generar leads y optimizar tus procesos. Diseñado especialmente para PYMEs y startups.</p>
+            <a href="#contact" class="btn" data-lang="hero-btn">Agenda tu llamada de diagnóstico</a>
+        </div>
+    </section>
+
+    <!-- Agents Section -->
+    <section id="agents">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-lang="agents-title">Nuestros Agentes de IA</h2>
+                <p data-lang="agents-desc">Agentes especializados para resolver los desafíos más comunes de tu negocio</p>
+            </div>
+            <div class="agents-grid">
+                <!-- Agent 1: Asistente Personal de WhatsApp -->
+                <div class="agent-card">
+                    <div class="agent-icon">WA</div>
+                    <h3 data-lang="agent1-title">Asistente Personal de WhatsApp</h3>
+                    <p data-lang="agent1-desc">Responde automáticamente a tus clientes, gestiona consultas, resuelve dudas y califica leads para que tu equipo de ventas pueda cerrar más oportunidades.</p>
+                    <small class="agent-note" data-lang="agent1-note">*Ideal para atención al cliente y captación inicial*</small>
+                </div>
+
+                <!-- Agent 2: Email-Scrapper e Ice Breaker -->
+                <div class="agent-card">
+                    <div class="agent-icon">ES</div>
+                    <h3 data-lang="agent2-title">Email-Scrapper & Ice Breaker</h3>
+                    <p data-lang="agent2-desc">Encuentra emails relevantes y envía mensajes personalizados para conectar con potenciales clientes.</p>
+                    <small class="agent-note" data-lang="agent2-note">*Perfecto para prospección B2B*</small>
+                </div>
+
+                <!-- Agent 3: Agente de Venta -->
+                <div class="agent-card">
+                    <div class="agent-icon">AV</div>
+                    <h3 data-lang="agent3-title">Agente de Venta</h3>
+                    <p data-lang="agent3-desc">Guía a tus prospectos a través del funnel de ventas con mensajes persuasivos y seguimiento inteligente para cerrar oportunidades.</p>
+                    <small class="agent-note" data-lang="agent3-note">*Cierra ventas 24/7 sin intervención humana*</small>
+                </div>
+
+                <!-- Agent 4: Generador de Leads -->
+                <div class="agent-card">
+                    <div class="agent-icon">GL</div>
+                    <h3 data-lang="agent4-title">Generador de Leads</h3>
+                    <p data-lang="agent4-desc">Identifica y califica leads de alta calidad desde múltiples fuentes para tu equipo de ventas.</p>
+                    <small class="agent-note" data-lang="agent4-note">*Alimenta tu pipeline de ventas constantemente*</small>
+                </div>
+
+                <!-- Agent 5: Gestor de Shopify -->
+                <div class="agent-card">
+                    <div class="agent-icon">GS</div>
+                    <h3 data-lang="agent5-title">Gestor de Shopify</h3>
+                    <p data-lang="agent5-desc">Administra tu tienda online: actualiza inventario, responde consultas y optimiza conversiones.</p>
+                    <small class="agent-note" data-lang="agent5-note">*Tu tienda online siempre atendida*</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-lang="testimonials-title">Lo que dicen nuestros clientes</h2>
+                <p data-lang="testimonials-desc">Empresas que ya transformaron sus operaciones con IAtomatico</p>
+            </div>
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <p class="testimonial-text" data-lang="testimonial1">"Gracias al Agente de WhatsApp, redujimos un 70% el tiempo de respuesta a clientes y aumentamos nuestras ventas un 40% en solo 2 meses."</p>
+                    <div class="testimonial-author">María Rodríguez</div>
+                    <div class="testimonial-role" data-lang="role1">Fundadora, TechStartups MX</div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <p class="testimonial-text" data-lang="testimonial2">"El Generador de Leads encontró clientes que nunca hubiéramos identificado manualmente. ¡Nuestro pipeline de ventas nunca ha estado tan lleno!"</p>
+                    <div class="testimonial-author">Carlos Méndez</div>
+                    <div class="testimonial-role" data-lang="role2">CEO, Soluciones Digitales</div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <p class="testimonial-text" data-lang="testimonial3">"Como startup con equipo pequeño, los agentes de IAtomatico son como tener un departamento de ventas y marketing completo trabajando 24/7."</p>
+                    <div class="testimonial-author">Ana Silva</div>
+                    <div class="testimonial-role" data-lang="role3">Co-fundadora, EcoInnovate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-lang="contact-title">Agenda tu llamada de diagnóstico</h2>
+                <p data-lang="contact-desc">Hablemos de cómo podemos transformar tu negocio con agentes de IA personalizados</p>
+            </div>
+            <div class="contact-form">
+                <form id="appointmentForm">
+                    <div class="form-group">
+                        <label for="name" data-lang="form-name">Nombre completo</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="company" data-lang="form-company">Empresa</label>
+                        <input type="text" id="company" name="company" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" data-lang="form-email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone" data-lang="form-phone">Teléfono (opcional)</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label data-lang="form-datetime">Fecha y hora preferida</label>
+                        <div class="date-time-group">
+                            <div class="form-group">
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="time" id="time" name="time" required>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn submit-btn" data-lang="form-submit">Agendar llamada</button>
+                </form>
+                <div id="successMessage" class="success-message" data-lang="form-success">
+                    ¡Gracias! Hemos recibido tu solicitud y nos pondremos en contacto para confirmar tu llamada de diagnóstico.
+                </div>
+                <!-- Para ver los datos del formulario (solo pruebas) -->
+                <div id="formResponse" class="form-response">
+                    <h3 data-lang="form-response-title">Datos del formulario (solo para pruebas):</h3>
+                    <p><strong data-lang="form-resp-name">Nombre:</strong> <span id="respName"></span></p>
+                    <p><strong data-lang="form-resp-company">Empresa:</strong> <span id="respCompany"></span></p>
+                    <p><strong data-lang="form-resp-email">Email:</strong> <span id="respEmail"></span></p>
+                    <p><strong data-lang="form-resp-phone">Teléfono:</strong> <span id="respPhone"></span></p>
+                    <p><strong data-lang="form-resp-datetime">Fecha y hora:</strong> <span id="respDateTime"></span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer with Contact and Legal -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <!-- Conéctate con Nosotros en el Footer -->
+                <div class="connect-info">
+                    <p>📧 iatomatico@gmail.com</p>
+                    <p>📞 +34 630 22 41 88</p>
+                </div>
+                
+                <!-- Enlaces Legales -->
+                <div class="legal-links">
+                    <a href="#" id="termsLink" data-lang="terms-link">Términos de Servicio</a>
+                    <a href="#" id="privacyLink" data-lang="privacy-link">Política de Privacidad</a>
+                    <a href="#" id="legalLink" data-lang="legal-link">Aviso Legal</a>
+                </div>
+                
+                <div class="copyright" data-lang="copyright">
+                    &copy; 2024 IAtomatico. Agentes de Inteligencia Artificial para PYMEs y Startups.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Legal Modals -->
+    <!-- Términos de Servicio Modal -->
+    <div id="termsModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeTerms">&times;</span>
+            <h2 id="termsTitle">Términos de Servicio</h2>
+            <div class="legal-content" id="termsContent">
+                <p><strong>Última actualización:</strong> 1 de enero de 2024</p>
+                <br>
+                <h3>1. Objeto</h3>
+                <p>Los presentes Términos de Servicio regulan el uso de los servicios de agentes de inteligencia artificial ofrecidos por IAtomatico a sus clientes.</p>
+                <br>
+                <h3>2. Servicios Personalizados</h3>
+                <p>Nuestros agentes de IA se configuran de forma personalizada tras una llamada de diagnóstico. Cada solución se cotiza individualmente según las necesidades específicas del cliente.</p>
+                <br>
+                <h3>3. Obligaciones del Cliente</h3>
+                <p>El cliente se compromete a proporcionar información veraz y completa durante el proceso de implementación, y a utilizar los agentes de IA conforme a la ley y a buenas prácticas comerciales.</p>
+                <br>
+                <h3>4. Propiedad Intelectual</h3>
+                <p>Toda la tecnología, algoritmos y agentes desarrollados por IAtomatico son propiedad exclusiva de la empresa. El cliente obtiene una licencia de uso limitada al período contratado.</p>
+                <br>
+                <h3>5. Limitación de Responsabilidad</h3>
+                <p>IAtomatico no garantiza resultados específicos ni asume responsabilidad por decisiones comerciales tomadas con base en las recomendaciones de los agentes de IA.</p>
+                <br>
+                <h3>6. Modificaciones</h3>
+                <p>Nos reservamos el derecho de modificar estos términos. Los cambios entrarán en vigor tras su publicación en esta página web.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Política de Privacidad Modal -->
+    <div id="privacyModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="closePrivacy">&times;</span>
+            <h2 id="privacyTitle">Política de Privacidad</h2>
+            <div class="legal-content" id="privacyContent">
+                <p><strong>Última actualización:</strong> 1 de enero de 2024</p>
+                <br>
+                <h3>1. Responsable del Tratamiento</h3>
+                <p>IAtomatico, con email de contacto iatomatico@gmail.com, es responsable del tratamiento de los datos personales recabados.</p>
+                <br>
+                <h3>2. Finalidad del Tratamiento</h3>
+                <p>Los datos personales se tratan para: gestionar solicitudes de información, prestar servicios de agentes de IA, y enviar comunicaciones comerciales (con consentimiento previo).</p>
+                <br>
+                <h3>3. Legitimación</h3>
+                <p>La base legal para el tratamiento es el consentimiento del interesado al completar el formulario de contacto o la ejecución de un contrato de servicios.</p>
+                <br>
+                <h3>4. Destinatarios</h3>
+                <p>No se ceden datos a terceros, salvo obligación legal o subcontratistas necesarios para la prestación del servicio (con cláusulas de confidencialidad).</p>
+                <br>
+                <h3>5. Derechos de los Interesados</h3>
+                <p>Puede ejercer sus derechos de acceso, rectificación, supresión, portabilidad, oposición y limitación del tratamiento contactando a iatomatico@gmail.com.</p>
+                <br>
+                <h3>6. Medidas de Seguridad</h3>
+                <p>Se aplican medidas técnicas y organizativas adecuadas para garantizar la seguridad y confidencialidad de los datos personales.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Aviso Legal Modal -->
+    <div id="legalModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeLegal">&times;</span>
+            <h2 id="legalTitle">Aviso Legal</h2>
+            <div class="legal-content" id="legalContent">
+                <p><strong>Última actualización:</strong> 1 de enero de 2024</p>
+                <br>
+                <h3>1. Información General</h3>
+                <p>En cumplimiento del artículo 10 de la Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico, se informa que esta página web es propiedad de:</p>
+                <br>
+                <h3>2. Datos del Titular</h3>
+                <p><strong>Nombre:</strong> IAtomatico<br>
+                <strong>Email:</strong> iatomatico@gmail.com<br>
+                <strong>Teléfono:</strong> +34 630 22 41 88<br>
+                <strong>Domicilio:</strong> España</p>
+                <br>
+                <h3>3. Condiciones de Uso</h3>
+                <p>El acceso a esta web es gratuito. El uso indebido de la información contenida en ella está prohibido y dará lugar a las responsabilidades legalmente establecidas.</p>
+                <br>
+                <h3>4. Propiedad Intelectual</h3>
+                <p>Todos los contenidos de la web (textos, imágenes, marcas, gráficos, etc.) son propiedad intelectual de IAtomatico o de terceros que han autorizado su uso.</p>
+                <br>
+                <h3>5. Legislación Aplicable</h3>
+                <p>Las presentes condiciones se rigen por la legislación española. Cualquier controversia se someterá a los Juzgados y Tribunales de España.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Translation data
+        const translations = {
+            en: {
+                // Hero
+                'hero-title': 'Automate your business with Artificial Intelligence Agents',
+                'hero-desc': 'IAtomatico offers specialized agents that work 24/7 to increase your sales, generate leads, and optimize your processes. Designed especially for SMEs and startups.',
+                'hero-btn': 'Schedule your diagnostic call',
+                
+                // Agents
+                'agents-title': 'Our AI Agents',
+                'agents-desc': 'Specialized agents to solve the most common challenges of your business',
+                'agent1-title': 'WhatsApp Personal Assistant',
+                'agent1-desc': 'Automatically respond to your customers, manage inquiries, resolve doubts, and qualify leads so your sales team can close more opportunities.',
+                'agent1-note': '*Ideal for customer service and initial lead capture*',
+                'agent2-title': 'Email-Scrapper & Ice Breaker',
+                'agent2-desc': 'Find relevant emails and send personalized messages to connect with potential customers.',
+                'agent2-note': '*Perfect for B2B prospecting*',
+                'agent3-title': 'Sales Agent',
+                'agent3-desc': 'Guide your prospects through the sales funnel with persuasive messages and intelligent follow-up to close opportunities.',
+                'agent3-note': '*Closes sales 24/7 without human intervention*',
+                'agent4-title': 'Lead Generator',
+                'agent4-desc': 'Identify and qualify high-quality leads from multiple sources for your sales team.',
+                'agent4-note': '*Constantly feeds your sales pipeline*',
+                'agent5-title': 'Shopify Manager',
+                'agent5-desc': 'Manage your online store: update inventory, respond to inquiries, and optimize conversions.',
+                'agent5-note': '*Your online store always attended*',
+                
+                // Testimonials
+                'testimonials-title': 'What our customers say',
+                'testimonials-desc': 'Companies that have already transformed their operations with IAtomatico',
+                'testimonial1': '"Thanks to the WhatsApp Agent, we reduced customer response time by 70% and increased sales by 40% in just 2 months."',
+                'testimonial2': '"The Lead Generator found customers we would never have identified manually. Our sales pipeline has never been so full!"',
+                'testimonial3': '"As a startup with a small team, IAtomatico\'s agents are like having a complete sales and marketing department working 24/7."',
+                'role1': 'Founder, TechStartups MX',
+                'role2': 'CEO, Digital Solutions',
+                'role3': 'Co-founder, EcoInnovate',
+                
+                // Contact Form
+                'contact-title': 'Schedule your diagnostic call',
+                'contact-desc': 'Let\'s talk about how we can transform your business with personalized AI agents',
+                'form-name': 'Full name',
+                'form-company': 'Company',
+                'form-email': 'Email address',
+                'form-phone': 'Phone (optional)',
+                'form-datetime': 'Preferred date and time',
+                'form-submit': 'Schedule call',
+                'form-success': 'Thank you! We have received your request and will contact you to confirm your diagnostic call.',
+                'form-response-title': 'Form data (for testing only):',
+                'form-resp-name': 'Name:',
+                'form-resp-company': 'Company:',
+                'form-resp-email': 'Email:',
+                'form-resp-phone': 'Phone:',
+                'form-resp-datetime': 'Date and time:',
+                
+                // Footer
+                'terms-link': 'Terms of Service',
+                'privacy-link': 'Privacy Policy',
+                'legal-link': 'Legal Notice',
+                'copyright': '&copy; 2024 IAtomatico. Artificial Intelligence Agents for SMEs and Startups.'
+            },
+            es: {
+                // Hero
+                'hero-title': 'Automatiza tu negocio con Agentes de Inteligencia Artificial',
+                'hero-desc': 'IAtomatico ofrece agentes especializados que trabajan 24/7 para aumentar tus ventas, generar leads y optimizar tus procesos. Diseñado especialmente para PYMEs y startups.',
+                'hero-btn': 'Agenda tu llamada de diagnóstico',
+                
+                // Agents
+                'agents-title': 'Nuestros Agentes de IA',
+                'agents-desc': 'Agentes especializados para resolver los desafíos más comunes de tu negocio',
+                'agent1-title': 'Asistente Personal de WhatsApp',
+                'agent1-desc': 'Responde automáticamente a tus clientes, gestiona consultas, resuelve dudas y califica leads para que tu equipo de ventas pueda cerrar más oportunidades.',
+                'agent1-note': '*Ideal para atención al cliente y captación inicial*',
+                'agent2-title': 'Email-Scrapper & Ice Breaker',
+                'agent2-desc': 'Encuentra emails relevantes y envía mensajes personalizados para conectar con potenciales clientes.',
+                'agent2-note': '*Perfecto para prospección B2B*',
+                'agent3-title': 'Agente de Venta',
+                'agent3-desc': 'Guía a tus prospectos a través del funnel de ventas con mensajes persuasivos y seguimiento inteligente para cerrar oportunidades.',
+                'agent3-note': '*Cierra ventas 24/7 sin intervención humana*',
+                'agent4-title': 'Generador de Leads',
+                'agent4-desc': 'Identifica y califica leads de alta calidad desde múltiples fuentes para tu equipo de ventas.',
+                'agent4-note': '*Alimenta tu pipeline de ventas constantemente*',
+                'agent5-title': 'Gestor de Shopify',
+                'agent5-desc': 'Administra tu tienda online: actualiza inventario, responde consultas y optimiza conversiones.',
+                'agent5-note': '*Tu tienda online siempre atendida*',
+                
+                // Testimonials
+                'testimonials-title': 'Lo que dicen nuestros clientes',
+                'testimonials-desc': 'Empresas que ya transformaron sus operaciones con IAtomatico',
+                'testimonial1': '"Gracias al Agente de WhatsApp, redujimos un 70% el tiempo de respuesta a clientes y aumentamos nuestras ventas un 40% en solo 2 meses."',
+                'testimonial2': '"El Generador de Leads encontró clientes que nunca hubiéramos identificado manualmente. ¡Nuestro pipeline de ventas nunca ha estado tan lleno!"',
+                'testimonial3': '"Como startup con equipo pequeño, los agentes de IAtomatico son como tener un departamento de ventas y marketing completo trabajando 24/7."',
+                'role1': 'Fundadora, TechStartups MX',
+                'role2': 'CEO, Soluciones Digitales',
+                'role3': 'Co-fundadora, EcoInnovate',
+                
+                // Contact Form
+                'contact-title': 'Agenda tu llamada de diagnóstico',
+                'contact-desc': 'Hablemos de cómo podemos transformar tu negocio con agentes de IA personalizados',
+                'form-name': 'Nombre completo',
+                'form-company': 'Empresa',
+                'form-email': 'Correo electrónico',
+                'form-phone': 'Teléfono (opcional)',
+                'form-datetime': 'Fecha y hora preferida',
+                'form-submit': 'Agendar llamada',
+                'form-success': '¡Gracias! Hemos recibido tu solicitud y nos pondremos en contacto para confirmar tu llamada de diagnóstico.',
+                'form-response-title': 'Datos del formulario (solo para pruebas):',
+                'form-resp-name': 'Nombre:',
+                'form-resp-company': 'Empresa:',
+                'form-resp-email': 'Email:',
+                'form-resp-phone': 'Teléfono:',
+                'form-resp-datetime': 'Fecha y hora:',
+                
+                // Footer
+                'terms-link': 'Términos de Servicio',
+                'privacy-link': 'Política de Privacidad',
+                'legal-link': 'Aviso Legal',
+                'copyright': '&copy; 2024 IAtomatico. Agentes de Inteligencia Artificial para PYMEs y Startups.'
+            }
+        };
+
+        // Language toggle functionality
+        let currentLang = 'es';
+        const languageToggle = document.getElementById('languageToggle');
+
+        languageToggle.addEventListener('click', () => {
+            currentLang = currentLang === 'es' ? 'en' : 'es';
+            languageToggle.textContent = currentLang.toUpperCase();
+            updateContent();
+            updateMetaTags();
+        });
+
+        function updateContent() {
+            // Update all elements with data-lang attribute
+            document.querySelectorAll('[data-lang]').forEach(element => {
+                const key = element.getAttribute('data-lang');
+                if (translations[currentLang][key]) {
+                    element.textContent = translations[currentLang][key];
+                }
+            });
+
+            // Update legal modal titles and content
+            if (currentLang === 'en') {
+                document.getElementById('termsTitle').textContent = 'Terms of Service';
+                document.getElementById('privacyTitle').textContent = 'Privacy Policy';
+                document.getElementById('legalTitle').textContent = 'Legal Notice';
+                
+                // Update legal content (simplified - in a real app, you'd have full translations)
+                document.getElementById('termsContent').innerHTML = `
+                    <p><strong>Last updated:</strong> January 1, 2024</p>
+                    <br>
+                    <h3>1. Purpose</h3>
+                    <p>These Terms of Service govern the use of artificial intelligence agent services offered by IAtomatico to its customers.</p>
+                    <br>
+                    <h3>2. Customized Services</h3>
+                    <p>Our AI agents are configured in a customized manner after a diagnostic call. Each solution is individually quoted according to the specific needs of the customer.</p>
+                    <br>
+                    <h3>3. Customer Obligations</h3>
+                    <p>The customer undertakes to provide truthful and complete information during the implementation process, and to use the AI agents in accordance with the law and good business practices.</p>
+                    <br>
+                    <h3>4. Intellectual Property</h3>
+                    <p>All technology, algorithms, and agents developed by IAtomatico are the exclusive property of the company. The customer obtains a limited usage license for the contracted period.</p>
+                    <br>
+                    <h3>5. Limitation of Liability</h3>
+                    <p>IAtomatico does not guarantee specific results nor assumes responsibility for business decisions made based on the recommendations of the AI agents.</p>
+                    <br>
+                    <h3>6. Modifications</h3>
+                    <p>We reserve the right to modify these terms. Changes will take effect upon publication on this website.</p>
+                `;
+                
+                document.getElementById('privacyContent').innerHTML = `
+                    <p><strong>Last updated:</strong> January 1, 2024</p>
+                    <br>
+                    <h3>1. Data Controller</h3>
+                    <p>IAtomatico, with contact email iatomatico@gmail.com, is responsible for the processing of personal data collected.</p>
+                    <br>
+                    <h3>2. Purpose of Processing</h3>
+                    <p>Personal data is processed to: manage information requests, provide AI agent services, and send commercial communications (with prior consent).</p>
+                    <br>
+                    <h3>3. Legal Basis</h3>
+                    <p>The legal basis for processing is the consent of the interested party when completing the contact form or the execution of a service contract.</p>
+                    <br>
+                    <h3>4. Recipients</h3>
+                    <p>Data is not transferred to third parties, except for legal obligations or necessary subcontractors for service provision (with confidentiality clauses).</p>
+                    <br>
+                    <h3>5. Rights of Data Subjects</h3>
+                    <p>You can exercise your rights of access, rectification, deletion, portability, objection, and limitation of processing by contacting iatomatico@gmail.com.</p>
+                    <br>
+                    <h3>6. Security Measures</h3>
+                    <p>Appropriate technical and organizational measures are applied to ensure the security and confidentiality of personal data.</p>
+                `;
+                
+                document.getElementById('legalContent').innerHTML = `
+                    <p><strong>Last updated:</strong> January 1, 2024</p>
+                    <br>
+                    <h3>1. General Information</h3>
+                    <p>In compliance with Article 10 of Law 34/2002, of July 11, on Information Society Services and Electronic Commerce, it is hereby informed that this website is owned by:</p>
+                    <br>
+                    <h3>2. Owner Details</h3>
+                    <p><strong>Name:</strong> IAtomatico<br>
+                    <strong>Email:</strong> iatomatico@gmail.com<br>
+                    <strong>Phone:</strong> +34 630 22 41 88<br>
+                    <strong>Address:</strong> Spain</p>
+                    <br>
+                    <h3>3. Terms of Use</h3>
+                    <p>Access to this website is free. Improper use of the information contained herein is prohibited and will result in legally established liabilities.</p>
+                    <br>
+                    <h3>4. Intellectual Property</h3>
+                    <p>All website content (texts, images, trademarks, graphics, etc.) is the intellectual property of IAtomatico or third parties who have authorized its use.</p>
+                    <br>
+                    <h3>5. Applicable Law</h3>
+                    <p>These terms are governed by Spanish law. Any dispute will be submitted to the Courts and Tribunals of Spain.</p>
+                `;
+            } else {
+                document.getElementById('termsTitle').textContent = 'Términos de Servicio';
+                document.getElementById('privacyTitle').textContent = 'Política de Privacidad';
+                document.getElementById('legalTitle').textContent = 'Aviso Legal';
+                
+                document.getElementById('termsContent').innerHTML = `
+                    <p><strong>Última actualización:</strong> 1 de enero de 2024</p>
+                    <br>
+                    <h3>1. Objeto</h3>
+                    <p>Los presentes Términos de Servicio regulan el uso de los servicios de agentes de inteligencia artificial ofrecidos por IAtomatico a sus clientes.</p>
+                    <br>
+                    <h3>2. Servicios Personalizados</h3>
+                    <p>Nuestros agentes de IA se configuran de forma personalizada tras una llamada de diagnóstico. Cada solución se cotiza individualmente según las necesidades específicas del cliente.</p>
+                    <br>
+                    <h3>3. Obligaciones del Cliente</h3>
+                    <p>El cliente se compromete a proporcionar información veraz y completa durante el proceso de implementación, y a utilizar los agentes de IA conforme a la ley y a buenas prácticas comerciales.</p>
+                    <br>
+                    <h3>4. Propiedad Intelectual</h3>
+                    <p>Toda la tecnología, algoritmos y agentes desarrollados por IAtomatico son propiedad exclusiva de la empresa. El cliente obtiene una licencia de uso limitada al período contratado.</p>
+                    <br>
+                    <h3>5. Limitación de Responsabilidad</h3>
+                    <p>IAtomatico no garantiza resultados específicos ni asume responsabilidad por decisiones comerciales tomadas con base en las recomendaciones de los agentes de IA.</p>
+                    <br>
+                    <h3>6. Modificaciones</h3>
+                    <p>Nos reservamos el derecho de modificar estos términos. Los cambios entrarán en vigor tras su publicación en esta página web.</p>
+                `;
+                
+                document.getElementById('privacyContent').innerHTML = `
+                    <p><strong>Última actualización:</strong> 1 de enero de 2024</p>
+                    <br>
+                    <h3>1. Responsable del Tratamiento</h3>
+                    <p>IAtomatico, con email de contacto iatomatico@gmail.com, es responsable del tratamiento de los datos personales recabados.</p>
+                    <br>
+                    <h3>2. Finalidad del Tratamiento</h3>
+                    <p>Los datos personales se tratan para: gestionar solicitudes de información, prestar servicios de agentes de IA, y enviar comunicaciones comerciales (con consentimiento previo).</p>
+                    <br>
+                    <h3>3. Legitimación</h3>
+                    <p>La base legal para el tratamiento es el consentimiento del interesado al completar el formulario de contacto o la ejecución de un contrato de servicios.</p>
+                    <br>
+                    <h3>4. Destinatarios</h3>
+                    <p>No se ceden datos a terceros, salvo obligación legal o subcontratistas necesarios para la prestación del servicio (con cláusulas de confidencialidad).</p>
+                    <br>
+                    <h3>5. Derechos de los Interesados</h3>
+                    <p>Puede ejercer sus derechos de acceso, rectificación, supresión, portabilidad, oposición y limitación del tratamiento contactando a iatomatico@gmail.com.</p>
+                    <br>
+                    <h3>6. Medidas de Seguridad</h3>
+                    <p>Se aplican medidas técnicas y organizativas adecuadas para garantizar la seguridad y confidencialidad de los datos personales.</p>
+                `;
+                
+                document.getElementById('legalContent').innerHTML = `
+                    <p><strong>Última actualización:</strong> 1 de enero de 2024</p>
+                    <br>
+                    <h3>1. Información General</h3>
+                    <p>En cumplimiento del artículo 10 de la Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico, se informa que esta página web es propiedad de:</p>
+                    <br>
+                    <h3>2. Datos del Titular</h3>
+                    <p><strong>Nombre:</strong> IAtomatico<br>
+                    <strong>Email:</strong> iatomatico@gmail.com<br>
+                    <strong>Teléfono:</strong> +34 630 22 41 88<br>
+                    <strong>Domicilio:</strong> España</p>
+                    <br>
+                    <h3>3. Condiciones de Uso</h3>
+                    <p>El acceso a esta web es gratuito. El uso indebido de la información contenida en ella está prohibido y dará lugar a las responsabilidades legalmente establecidas.</p>
+                    <br>
+                    <h3>4. Propiedad Intelectual</h3>
+                    <p>Todos los contenidos de la web (textos, imágenes, marcas, gráficos, etc.) son propiedad intelectual de IAtomatico o de terceros que han autorizado su uso.</p>
+                    <br>
+                    <h3>5. Legislación Aplicable</h3>
+                    <p>Las presentes condiciones se rigen por la legislación española. Cualquier controversia se someterá a los Juzgados y Tribunales de España.</p>
+                `;
+            }
+        }
+
+        function updateMetaTags() {
+            if (currentLang === 'en') {
+                document.title = 'IAtomatico | AI Agents for SMEs and Startups - Automate Your Business';
+                document.querySelector('meta[name="description"]').setAttribute('content', 'IAtomatico offers specialized artificial intelligence agents for SMEs and startups. Automate sales, customer service, lead generation, and Shopify management. Schedule your diagnostic call today!');
+                document.querySelector('meta[property="og:title"]').setAttribute('content', 'IAtomatico | AI Agents for SMEs and Startups');
+                document.querySelector('meta[property="og:description"]').setAttribute('content', 'Automate your business with specialized artificial intelligence agents. Designed for SMEs and startups that want to scale without complications.');
+                document.documentElement.setAttribute('lang', 'en');
+            } else {
+                document.title = 'IAtomatico | Agentes de IA para PYMEs y Startups - Automatiza tu Negocio';
+                document.querySelector('meta[name="description"]').setAttribute('content', 'IAtomatico ofrece agentes de inteligencia artificial especializados para PYMEs y startups. Automatiza ventas, atención al cliente, generación de leads y gestión de Shopify. ¡Agenda tu llamada de diagnóstico hoy!');
+                document.querySelector('meta[property="og:title"]').setAttribute('content', 'IAtomatico | Agentes de IA para PYMEs y Startups');
+                document.querySelector('meta[property="og:description"]').setAttribute('content', 'Automatiza tu negocio con agentes de inteligencia artificial especializados. Diseñado para PYMEs y startups que quieren escalar sin complicaciones.');
+                document.documentElement.setAttribute('lang', 'es');
+            }
+        }
+
+        // Form submission handling with data display (for testing)
+        document.getElementById('appointmentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const company = document.getElementById('company').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value || (currentLang === 'en' ? 'Not provided' : 'No proporcionado');
+            const date = document.getElementById('date').value;
+            const time = document.getElementById('time').value;
+            
+            if (name && company && email && date && time) {
+                // Show success message
+                document.querySelector('.contact-form form').style.display = 'none';
+                document.getElementById('successMessage').style.display = 'block';
+                
+                // Display form data (for testing purposes only)
+                document.getElementById('respName').textContent = name;
+                document.getElementById('respCompany').textContent = company;
+                document.getElementById('respEmail').textContent = email;
+                document.getElementById('respPhone').textContent = phone;
+                document.getElementById('respDateTime').textContent = `${date} ${currentLang === 'en' ? 'at' : 'a las'} ${time}`;
+                document.getElementById('formResponse').style.display = 'block';
+                
+                // Scroll to response
+                document.getElementById('formResponse').scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            if (!['termsLink', 'privacyLink', 'legalLink'].includes(anchor.id)) {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth' });
+                    }
+                });
+            }
+        });
+
+        // Modal functionality
+        function openModal(modalId) {
+            document.getElementById(modalId).style.display = 'flex';
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = 'none';
+        }
+
+        // Terms Modal
+        document.getElementById('termsLink').addEventListener('click', (e) => {
+            e.preventDefault();
+            openModal('termsModal');
+        });
+        document.getElementById('closeTerms').addEventListener('click', () => {
+            closeModal('termsModal');
+        });
+
+        // Privacy Modal
+        document.getElementById('privacyLink').addEventListener('click', (e) => {
+            e.preventDefault();
+            openModal('privacyModal');
+        });
+        document.getElementById('closePrivacy').addEventListener('click', () => {
+            closeModal('privacyModal');
+        });
+
+        // Legal Modal
+        document.getElementById('legalLink').addEventListener('click', (e) => {
+            e.preventDefault();
+            openModal('legalModal');
+        });
+        document.getElementById('closeLegal').addEventListener('click', () => {
+            closeModal('legalModal');
+        });
+
+        // Close modals when clicking outside
+        window.addEventListener('click', (e) => {
+            if (e.target.classList.contains('modal')) {
+                e.target.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
